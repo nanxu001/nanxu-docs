@@ -164,7 +164,7 @@ export default hopeTheme({
     docsearch: {
       appId: verificationConfig.docsearch.appId,
       apiKey: verificationConfig.docsearch.apiKey,
-      indexName: verificationConfig.docsearch.indexName,
+      indices: [verificationConfig.docsearch.indexName],
     },
 
     seo: {
